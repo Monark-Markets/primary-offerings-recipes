@@ -248,7 +248,7 @@ public class InvestorRecipes {
 				.withinRange('0', 'z')
 				.filteredBy(LETTERS, DIGITS)
 				.get();
-		return "Investor-" + generator.generate(20);
+		return generator.generate(20);
 	}
 
 	private static Investor createInvestor(CreateInvestor createInvestor) {
