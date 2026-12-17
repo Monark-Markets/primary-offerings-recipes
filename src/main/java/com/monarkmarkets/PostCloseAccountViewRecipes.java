@@ -72,6 +72,7 @@ public class PostCloseAccountViewRecipes {
 						investorSubscriptionId,
 						null,
 						null,
+						null, // prospectiveOfferingId
 						null,
 						null,
 						currentPage,
