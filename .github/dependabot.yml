@@ -5,6 +5,12 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    groups:
+      jackson:
+        patterns:
+          - "com.fasterxml.jackson.core:jackson-*"
+          - "com.fasterxml.jackson.jaxrs:jackson-*"
+          - "com.fasterxml.jackson.datatype:jackson-*"
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
